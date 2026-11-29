@@ -1,0 +1,30 @@
+body {margin: 0;}
+.thanhngang {height: 60px;
+  background-color: rgb(101, 192, 222);
+  padding: 1px;}
+.logo {width: 100px;}
+.banner {background-image: url("Banner.jpg"); background-size: 100%; background-position: center 57%;
+        padding: 100px; text-align: center; color: white; font-size:20px; font-family: Arial Bold; text-shadow: 2px 2px 2px black;}
+body > h1{color: red;}
+.slogan {width: 100%; text-align: center;}
+.row {display: flex; background-color: lightgrey;}
+.block {flex: 1; padding: 12px; text-align: center;}
+
+.THPT {color: white; background-color: blue;}
+.tkb {width: 40%; margin: 10px auto; border-collapse: collapse; background-color: white; text-align: center;}
+.tkb th, .tkb td {border: 2px solid black; padding: 5px;}
+.tkb th {background-color: #00FFFF; color: black;}
+h3 span {color: yellow; background-color: red}
+section > h2 {padding: 10px; width: 20%; background-color: pink; box-shadow: 3px 2px 3px;}
+
+.kyniem {width: 85%; margin: 25px auto;}
+.cell_text {padding: 0 4rem; width: 50%; text-align: left;}
+.cell_img {width: 50%; text-align: center;}
+.img {width: 80%; border-radius: 20px; box-shadow: 5px 3px 5px;}
+.img:hover {width: 85%; cursor: pointer;}
+.bangTN {text-align: left; width: 40%}
+
+footer {padding: 10px; margin: 1px; background-color: lightgrey}
+.link {text-align: left; color: navy;} 
+.contact {padding-left: 50px;}
+a:hover {color: red; font-size: 120%}
